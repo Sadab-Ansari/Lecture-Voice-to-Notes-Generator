@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env/
+
+# Streamlit
+.streamlit/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# API Keys and secrets
+ai_helpers.py  # if it contains your API key, or move key to .env
+
+# Uploaded files / temporary uploads
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+temp_*
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Mac/Linux
+*.lock
